@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "902764243631",
+    "project_id": "allinonehousehold",
+    "storage_bucket": "allinonehousehold.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:902764243631:android:faef583c4814695a4f025a",
+        "android_client_info": {
+          "package_name": "com.cleanswift.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzWUHlPK0BYqZIFA6yaRy61Hy4uQesV-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
